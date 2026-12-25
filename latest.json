@@ -1,10 +1,10 @@
 {
-    "version":  "0.5.3",
-    "notes":  "Refonte Liquid Glass 60 FPS (sidebar animée, barre flottante), mode AutoMix intelligent (double flux A/B, BPM/cue, equal-power, bass-swap) et paroles synchronisées immersives Apple Music (LRCLIB, mot-à-mot, flou de profondeur, pauses instrumentales).",
+    "version":  "0.5.4",
+    "notes":  "Moteur audio instantané (streaming progressif, préchargement double-buffer, cache LRU hybride RAM/disque), chaîne HD 32-bit float, normalisation LUFS et mode Spatial / Dolby Atmos.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.5.3_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVZOMjhqeEY1d2VaYW9yR3hJSmNEdTlsckdzQVNzcjVoc1JCcWN0N1Y3akpKWUNoYW83U2FySnRyUFdOcEhTNW90QXQ4RENXWmcxNXk5dkkwNWhoS2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQyMDY5CWZpbGU6Tm9jdHVybmVfMC41LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zCmdyMnpONlVHOU8rUGdxL094QW5pVVRmWjdra2JEYVN5ekRjRjdwQVh6V05ISG04MWtTNWN0ZjJLQk0wVzVZS2R2Z1ZES0k4RUJjQnNZdndCeHM3N0J3PT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.5.4_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVNvb1lva0JCREFGWXhRQlo1RUt5STRKZ1ZhY0pFR2tEZ2Y3ZGQ5VFpybVp0M3NtWDNZNng1WUpqWnY0T0ZhNUJZUzBaTDRvS2JrWmlQVklJM2tRbXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQzMDc1CWZpbGU6Tm9jdHVybmVfMC41LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40CkRhbXMyWFUvOGlxOWhESXVuaC8zQWV6MDVCOFBYNVUvNzM5Tk16VC9oU0JUb2hKQnp1anJLS1dXb01teHY1R2NyanV2Y3d3UVM4Y0N6c2VHazdSTkJ3PT0K"
                                          }
                   }
 }
