@@ -1,10 +1,10 @@
 {
-  "version": "0.3.4",
-  "notes": "Première mise à jour automatique de Nocturne.",
+  "version": "0.3.5",
+  "notes": "Textes des réglages plus clairs. Vérifie la mise à jour automatique.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.3.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMGhQczBXU3pJNUdTWFpuZndieGpra0d2OHFIeE83TkVFNWRHYlgzQy9ER1NtaFljc1NDU2RLY2JQNzFUQU9rWTRiWU9zV3RNUkRwbFg0Qzc3VHh3eEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjMzODAyCWZpbGU6Tm9jdHVybmVfMC4zLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy40ClhJMVZ0a0FzMm0wRXZQcE1uNU9PT0drS1hSYmpLeDBiZ2RQVG44UGVJTCtQRUc3SUFoNnZEcldvbVk5NWtpcGxRTEVwZ1lnRU00ZWl1MmZHRkFIY0RBPT0K"
+      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.3.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMGcvTHpMQzVhcC9zMGd0RU1mMFlPalNzbWFKUHE1aHRCc1A0Z2NCekkyMWJaQmdDWDgyd1pqSnhsakRqZDdLRzJsWEdaRE9iZGJXdTRXK2YvQ1h5dXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM0NzM2CWZpbGU6Tm9jdHVybmVfMC4zLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy41ClFBdXpZL2QxOWFqWndBbUFRUnh0NzVYMzlpd3IrZzdiUGdtTjhPODAzUUV3UWtnZmd4aExhazUyUnQ4K2xuYVd2YU1vN0dYQUlXbGFhMTN6cDRJWURnPT0K"
     }
   }
 }
