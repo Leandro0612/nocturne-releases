@@ -1,10 +1,10 @@
 {
-    "version":  "0.5.1",
-    "notes":  "Égaliseur Basique/Pro, 7 effets audio DSP temps réel (Sous l\u0027eau, Vague, Lo-Fi, Téléphone, Écho, Chorus, Réverb), journal connect.log (64 Kio) et copie rapide dans le menu.",
+    "version":  "0.5.2",
+    "notes":  "Égaliseur, effets audio DSP, balance, largeur stéréo, choix de sortie audio, fondu et visualiseur désormais actifs aussi sur tous les titres en lecture directe.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.5.1_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVIxL25TQ0N4NG02MDk1b0hNM3J3K3NTcnBWejM4eFA2c2hsSHFTWmFSV3ZZKy9CQUhyUWFEWkdhK3pwU0p1MjU3T2dKS0pkMHErWVZtV3NYaldXU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQwMTg1CWZpbGU6Tm9jdHVybmVfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCmVjK1ZkQkZseU9EbU5CZDhWbTRIUVRHZGFWZU5nVHdLd3N6R1FoR1dnK1ppMC9pVGhYQXJLSEFvTkU3NWRsa2dDUUR1cGY2QWJveHJZWVA3UnN3aUFRPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.5.2_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVpmRHQyMEo3MzBGRXRNRGRnaElObWZEeTZpa0c0RWY1b3FMU0FSMzcxT3hTZGkwNkVncUwvMXFZbk5wNnJOcTJHRzNibXlnTGlISTRPNlZ5VmRIV1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQwOTEwCWZpbGU6Tm9jdHVybmVfMC41LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yCk42Zyt4YjJiYUh5bUpRUGlIa3l5ZHV5am9FTGp6d0w4TzFBeWFEWEZpQkRxLzBVNEV4NkJ4cUZKaUQzQVdnSzdpdEdQTkNDQm5BU0NnYkZleitMN0NnPT0K"
                                          }
                   }
 }
