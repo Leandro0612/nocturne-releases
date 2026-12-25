@@ -1,10 +1,10 @@
 {
-  "version": "0.3.6",
-  "notes": "Clique sur un titre sans fichier : tu entends un extrait de 30 secondes, et tu peux l'ouvrir en entier sur YouTube.",
+  "version": "0.4.0",
+  "notes": "Écoute tes playlists en entier dans Nocturne avec ton compte Spotify Premium. Pour commencer : Réglages, puis Relier Spotify.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.3.6_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMHJ5YUVqOE1vc3VGRWl4UUVNeVVHSzJBL2xtV3UycmszNGp6dGNwRjFyKy80S0t4aE94eXVUU3EyMFhjckxZWGN1K3pVZWFZNGlxeDBlVEJYcnorU1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM1MDI4CWZpbGU6Tm9jdHVybmVfMC4zLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy42ClVvemF1Yk1DekErdmFGRmdWQ0ZZZDlUM0ZZdFhSZVZST1k4MGpubmJlcnJkcTZwMkV3cWlrWnBRZm9kMWlRc0lRVndqMjBxbHd6eWpEeFlCenUyMENRPT0K"
+      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.4.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMGtxZzBwZVJqenVDMlJQL1kzd01qbmFiM0JOcXR2b3EzOUc1N0VZL0RBQVZ6QkthNWR1MGY3NnlHUzgvamdLMFhQVmRBeVN5L2g4VDN4T3MzVlN2N0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM2MDE5CWZpbGU6Tm9jdHVybmVfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wClNpNXRUTVJyakpxNkJPV3NBY1hNR2UvcXhQYnB2amZYK0tCWXBqL0FRQWJ4aCtYYVlZU3JYaVBlWTRKTjM3VFhuWDhPNkdJRlNoMER0dmZ2WmJqZEFRPT0K"
     }
   }
 }
