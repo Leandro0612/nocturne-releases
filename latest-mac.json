@@ -1,0 +1,14 @@
+{
+  "version": "0.4.0",
+  "notes": "Écoute tes playlists en entier dans Nocturne avec ton compte Spotify Premium. Pour commencer : Réglages, puis Relier Spotify.",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.4.0_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMHJxeEpoLzZPQlQ5azV3UmhJd0hSdnlUeXNKRnQyN1F4eTZOVDdmUzVrM0JuZTYyS3JqWUJ1d3JMUFlpdkhWdDMyeW9LV0lmZk9aMXZ4eThPWlVYeHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3NjE0CWZpbGU6Tm9jdHVybmVfMC40LjBfbWFjLmFwcC50YXIuZ3oKWVh2R01GcDY3K09YY3RrTzZBYXo1aEpFVEo2Y25sYVpmOGRWK09tRnJMa1hLVEhCTzI0eENtdENwU1dzMzR2dG1pUG1jcHR2QXU4Mmk5aURoRkZvQVE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.4.0_mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMHJxeEpoLzZPQlQ5azV3UmhJd0hSdnlUeXNKRnQyN1F4eTZOVDdmUzVrM0JuZTYyS3JqWUJ1d3JMUFlpdkhWdDMyeW9LV0lmZk9aMXZ4eThPWlVYeHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3NjE0CWZpbGU6Tm9jdHVybmVfMC40LjBfbWFjLmFwcC50YXIuZ3oKWVh2R01GcDY3K09YY3RrTzZBYXo1aEpFVEo2Y25sYVpmOGRWK09tRnJMa1hLVEhCTzI0eENtdENwU1dzMzR2dG1pUG1jcHR2QXU4Mmk5aURoRkZvQVE9PQo="
+    }
+  }
+}
