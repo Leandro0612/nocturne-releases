@@ -1,10 +1,10 @@
 {
-    "version":  "0.5.2",
-    "notes":  "Égaliseur, effets audio DSP, balance, largeur stéréo, choix de sortie audio, fondu et visualiseur désormais actifs aussi sur tous les titres en lecture directe.",
+    "version":  "0.5.3",
+    "notes":  "Refonte Liquid Glass 60 FPS (sidebar animée, barre flottante), mode AutoMix intelligent (double flux A/B, BPM/cue, equal-power, bass-swap) et paroles synchronisées immersives Apple Music (LRCLIB, mot-à-mot, flou de profondeur, pauses instrumentales).",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.5.2_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVpmRHQyMEo3MzBGRXRNRGRnaElObWZEeTZpa0c0RWY1b3FMU0FSMzcxT3hTZGkwNkVncUwvMXFZbk5wNnJOcTJHRzNibXlnTGlISTRPNlZ5VmRIV1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQwOTEwCWZpbGU6Tm9jdHVybmVfMC41LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yCk42Zyt4YjJiYUh5bUpRUGlIa3l5ZHV5am9FTGp6d0w4TzFBeWFEWEZpQkRxLzBVNEV4NkJ4cUZKaUQzQVdnSzdpdEdQTkNDQm5BU0NnYkZleitMN0NnPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.5.3_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVZOMjhqeEY1d2VaYW9yR3hJSmNEdTlsckdzQVNzcjVoc1JCcWN0N1Y3akpKWUNoYW83U2FySnRyUFdOcEhTNW90QXQ4RENXWmcxNXk5dkkwNWhoS2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQyMDY5CWZpbGU6Tm9jdHVybmVfMC41LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zCmdyMnpONlVHOU8rUGdxL094QW5pVVRmWjdra2JEYVN5ekRjRjdwQVh6V05ISG04MWtTNWN0ZjJLQk0wVzVZS2R2Z1ZES0k4RUJjQnNZdndCeHM3N0J3PT0K"
                                          }
                   }
 }
