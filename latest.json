@@ -1,10 +1,10 @@
 {
-  "version": "0.3.5",
-  "notes": "Textes des réglages plus clairs. Vérifie la mise à jour automatique.",
+  "version": "0.3.6",
+  "notes": "Clique sur un titre sans fichier : tu entends un extrait de 30 secondes, et tu peux l'ouvrir en entier sur YouTube.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.3.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMGcvTHpMQzVhcC9zMGd0RU1mMFlPalNzbWFKUHE1aHRCc1A0Z2NCekkyMWJaQmdDWDgyd1pqSnhsakRqZDdLRzJsWEdaRE9iZGJXdTRXK2YvQ1h5dXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM0NzM2CWZpbGU6Tm9jdHVybmVfMC4zLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy41ClFBdXpZL2QxOWFqWndBbUFRUnh0NzVYMzlpd3IrZzdiUGdtTjhPODAzUUV3UWtnZmd4aExhazUyUnQ4K2xuYVd2YU1vN0dYQUlXbGFhMTN6cDRJWURnPT0K"
+      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.3.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMHJ5YUVqOE1vc3VGRWl4UUVNeVVHSzJBL2xtV3UycmszNGp6dGNwRjFyKy80S0t4aE94eXVUU3EyMFhjckxZWGN1K3pVZWFZNGlxeDBlVEJYcnorU1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM1MDI4CWZpbGU6Tm9jdHVybmVfMC4zLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy42ClVvemF1Yk1DekErdmFGRmdWQ0ZZZDlUM0ZZdFhSZVZST1k4MGpubmJlcnJkcTZwMkV3cWlrWnBRZm9kMWlRc0lRVndqMjBxbHd6eWpEeFlCenUyMENRPT0K"
     }
   }
 }
