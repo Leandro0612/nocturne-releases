@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.0",
-    "notes":  "Statut Discord : tes amis voient ce que tu écoutes.",
+    "version":  "0.7.1",
+    "notes":  "Statut Discord actif par défaut : tes amis voient le titre, l\u0027artiste, la pochette et la progression comme sur Spotify.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.0_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVdRR2Nhb2V3YUpVdXpPeEhsMi9yNHA3V3RySUdzdkh4NU4vUDNvZ0lSOVlLdDVPdklObGFEK2wrZDlQd3lENlFvdENzNXdGKzZoMUlrK1NJZFNjb2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5NTU2CWZpbGU6Tm9jdHVybmVfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCkU5NDdsdXJ2T0pZSEQvZEJhTTdvZmU0Nk5DTFh2ZHZmampCeTFqWlZFaGxYUmZmUFFIVVV1d0piZnZxZVNsOEJseVh1NzRwSm41L0t1STNnQ2RWT0RRPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.1_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVM0VWpXMHI5WmIyZmovQkJnaEZNeDVrSW9JSm83ZWJEdXE3SElIQzJmU3p0Tjc4Umw4bXpWUWdpTHhHZXBVNGY3MEp5ZTMwZVBUZldHWU8wRUdXQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIwODIwCWZpbGU6Tm9jdHVybmVfMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xCnVnSm1IalFMdFlpb2dFRDQrOERaRVVVV1Q1R1kvamsvejFJazBHUGl1MUR0eW5FY2xCMm9LUnpSZXpER2hybGZMSEU0TlZ0ZG1VaCt2cFY5cVZhRUR3PT0K"
                                          }
                   }
 }
