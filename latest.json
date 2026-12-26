@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.5",
-    "notes":  "Correction définitive du bouton et raccourci Musique suivante : file de commande unifiée non-bloquante, interruption instantanée d\u0027AutoMix, annulation immédiate yt-dlp/préchargement et logs [NEXT].",
+    "version":  "0.7.6",
+    "notes":  "Connexion Spotify directe (OAuth 2.0 PKCE + trousseau système) et synchronisation automatique des playlists et titres likés vers la bibliothèque locale.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.5_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWNtekovYUlTZktqY3FtWGpjM1kzVkI4eDJmZUZzTWYvclRBeXhHNkxGTC83Qjd6eTMwQlJOYS9hTExDQzZ6SjhESkdBb0l3VGpzaS82MnlqOUpaUVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI2ODIzCWZpbGU6Tm9jdHVybmVfMC43LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Ck1BU3VUajk0RjlybUl5VFpDb2Q4Z1Z3QTlOcXNuUDR1MmpSSjU0dlhGZ08yWkcvVmc1eG5Kdk8wOVF6eUswVnE3V0Y4QTErRWJZbHcrRUplUGk0T0JRPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.6_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWJYSEV2eWhqckhDaTRja1ZibiszbWJJdnI4SXI2S0FCRGRlcHdpY3NBSDJhQWhqaGZqd0REa1FrUjF4SHBOQmlOcjQ1VjBaRTZkT3RDODV2SUYvOUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI3NjE4CWZpbGU6Tm9jdHVybmVfMC43LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42CnNObEMvNDdNWkc2bTNpRm1pb21vemtOaURGd2RQSkRPTUhVV3l4YTBFK0o5anZEUCtRZGlpS0xzaG5OUkR5cEpta3BWZUJreGw2NUJqTC9qS3VPRUN3PT0K"
                                          }
                   }
 }
