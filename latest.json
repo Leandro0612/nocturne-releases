@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.2",
-    "notes":  "Refonte Liquid Glass des contrôles de lecture : icônes monoline unifiées, états subtils, tooltips verre dépoli, micro-animations 60 FPS et slider de volume repensé.",
+    "version":  "0.7.3",
+    "notes":  "Reprise automatique en pause de la dernière musique écoutée à la réouverture (avec position exacte) et badge logo Nocturne sur le statut Discord.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.2_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVZNZjArM29zMWYwU00yTHhRb1JzelpPMTZQZTQwZDhEeC8wWFRWTVlCMzRUYjZxWHEzdU5YOEVEbkdRU21kdWRycUdXRHJNMkNwSTdCdUFnYTdXY3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyMDM1CWZpbGU6Tm9jdHVybmVfMC43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yCmZWUVdEZGxlWjIxK0Z1MzNqZS9lZ2VhdGR4S3AwS0VlM2h5c0RFcEtGQWpVVUpSbGRIYmFzaG5vdVFYTmZJb0poK0d2NjZrMU1pb0lwZytHTy82YURnPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.3_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWVOaFFRc0FmQUkvZFF0NUNFWDBVMGdDVDU0b3c3YkVSdm1jZk5GcGJ5WGNGNGJ1OEVEWEhkNCtwT01GbXVSRng1YkwxeWVpMTluQ3VrZXg1UUQxRFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIzMDczCWZpbGU6Tm9jdHVybmVfMC43LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zCndpbWZUMzdCMlpTWi83cC9JclVRcEgrUUtRejlTalBLOHluWVpXM0R5Q2FEYnZ2QXhJRXIwMUx3bHNyc0c3UWZEM2doWjFDd21PQVdiY2NsOCt3ZURRPT0K"
                                          }
                   }
 }
