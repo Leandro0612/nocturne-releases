@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.6",
-    "notes":  "Connexion Spotify directe (OAuth 2.0 PKCE + trousseau système) et synchronisation automatique des playlists et titres likés vers la bibliothèque locale.",
+    "version":  "0.7.8",
+    "notes":  "Fiabilisation complète du skip (Suivant / Précédent) : generation_id atomique anti-race condition, annulation immédiate yt-dlp/préchargement, coupure propre AutoMix, synchronisation shuffle/repeat et logs [SKIP]. Inclut aussi la recherche catalogue Spotify (0.7.7).",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.6_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWJYSEV2eWhqckhDaTRja1ZibiszbWJJdnI4SXI2S0FCRGRlcHdpY3NBSDJhQWhqaGZqd0REa1FrUjF4SHBOQmlOcjQ1VjBaRTZkT3RDODV2SUYvOUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI3NjE4CWZpbGU6Tm9jdHVybmVfMC43LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42CnNObEMvNDdNWkc2bTNpRm1pb21vemtOaURGd2RQSkRPTUhVV3l4YTBFK0o5anZEUCtRZGlpS0xzaG5OUkR5cEpta3BWZUJreGw2NUJqTC9qS3VPRUN3PT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.8_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWR5VW1ZOGxkV2tGUEd3R1dDMkE5UnpDblZnQVRQaXcvdEhIYkUzNWRZaHZsaEtHQm1nUWcyZ3oxdldvK256d0gzUnRCcStiSE5ZcGwxaUlmclhUdEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI5MTY0CWZpbGU6Tm9jdHVybmVfMC43LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44CmxEWmpjUEx3WXh4NjBOeHZZeVc4K3BCSTBWTlhibTRWZG5KWi93NnQwVFlWaWRyRTFsdm9VdGRNTEJENG8vbnpTL1luaC9sV1loRVc2VjQ1eVZVYUFBPT0K"
                                          }
                   }
 }
