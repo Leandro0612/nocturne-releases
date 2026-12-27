@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.11",
-    "notes":  "Discord Rich Presence fiabilisé, support Écouter avec Nocturne et favoris synchronisés avec Spotify.",
+    "version":  "0.7.12",
+    "notes":  "Correctifs audio temps réel (normalisation LUFS en préchargement, skip avant-plan, veille 60 Hz) et durcissement sécurité (yt-dlp 2026.12.12 épinglé SHA-256, anti-DNS rebinding, zéro panic).",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.11_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVRrOWREb3MxR1ZuZW00ZWUxdjFtZExuUTVYSnV4ZU0yNFBrWFRBakoyWHJmMVFKZUNFbUs5N01jQnFRVldUekdxckVjVjVvOUpJSzdEbHpvOThUcGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMyNDEyCWZpbGU6Tm9jdHVybmVfMC43LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTEKeFNSbTRiN0tPZ013QldKb0lvRlhBRGlXR0JMRmVVbVBITmFvVUNPdnRXVXpJaysrYmFrbnJ1eUEvVlp2NWNDT0o5WHpSbnVqcERoQ1lXR2RxWThLQnc9PQo="
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.12_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVp4QjV4RjJjeFJ2THdFcENaSm01TjlkdUpISDFKZ0I4ZmM1ck43dEl5eHhVdWhwRjE3dEt4REVVcDVEQ2pDZXhjMEdJVzNPM2VCUUZXZ1IzRE96YkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyNDg3CWZpbGU6Tm9jdHVybmVfMC43LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTIKcU9kWGNzZ3pZZDByR3FtTEFQM3RTL1lyRCtpeDFlc0o2TUEzakMrKzJ1ZTRsRElUTnpMU25mcFNoa1B3Tlk2VDFDMUQvRGpweXVveWU5eEppMEdLQkE9PQo="
                                          }
                   }
 }
