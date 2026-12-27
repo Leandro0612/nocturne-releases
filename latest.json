@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.13",
-    "notes":  "Import de playlists Spotify publiques par simple lien, sans compte Premium ni OAuth.",
+    "version":  "0.7.14",
+    "notes":  "Connexion Spotify Gratuit/Premium via WebView, recherche catalogue Deezer/iTunes instantanée, import d\u0027albums publics, préchargement 512 Ko / survol 150 ms et badge qualité audio.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.13_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVlMdGVSNjZJbWlicEFFVlBkNHJSbHViZzFVVHRMc2dLV3FSUFlucUk4dG96MUFzMU82ZGdqcVRWbnNORGpVMWxaS0p6UHNvWXhJSFhrUXV0bVVHRkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA2NDYxCWZpbGU6Tm9jdHVybmVfMC43LjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMKQkZ2QkJobkg5bVhHbFp6bndVMExGczRZNkxXVTAycFpqQ3lIZzd6L0c5bSt4V29vbmRrNVpBS1NZMDRONWFkTjlSakFFd0NtNTVmRXdSdkw5YkhFREE9PQo="
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.14_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVFnTzNUQUtZT0tkeW1CQlJBSzhnT3ovajFlakFFSS80bnI5eGZUSjRuK0I2b3htTXhGcVpwdW95ai9KOXgzdzgwTXZoMUMvOXpXOWZVSnJVNFlCTHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA4MzQyCWZpbGU6Tm9jdHVybmVfMC43LjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQKOG8xVDRFOG5Zd3oyUDV2dEU5V2dEVnZ5OEtMRHVidGlFU0J4RjdRckw0dTV0MTB3ZjVqWFgwUkVEV1pHV2JMQkZLNzdtWEZUWnJMbzBHOC9OSXdnQnc9PQo="
                                          }
                   }
 }
