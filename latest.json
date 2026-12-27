@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.9",
-    "notes":  "Synchronisation Spotify complète et tolérante (pagination intégrale, retries 429, support /items 2026, playlists identifiées par spotify_id, progression temps réel et signalement des playlists éditoriales restreintes), stockage sécurisé refresh_token + fallback DPAPI Windows, et carte Discord Rich Presence améliorée.",
+    "version":  "0.7.10",
+    "notes":  "Correctif critique démarrage (migration SQLite playlists.spotify_id sur bases existantes) et correctif recherche catalogue Spotify (limite API 2026 limit=10, désérialisation tolérante, logs HTTP et erreurs claires).",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.9_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWFqenExWm03bDMrMHJXUWhXNkRaVlgxQVZtdzkyNWdjbjhQUXkzVXFNK0dlZlBTSlgvdytIY2p0Ky9zQzU0OHVWeGxlbXhHWDNhTXYxczNUQXdoNmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwMjA3CWZpbGU6Tm9jdHVybmVfMC43LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45ClAzT1EzOGFsTmhlYUdHV3NjOGRpVGNnZzRTeUphdThjeE5aTVJSZTlCTkJKWFRpSFg2ajMzT3UvTXhTYWJOYkxzdHZsVDVSWkNBMk9RdFBPVVRxK0N3PT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.10_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWJ2VlhsNnZqWFhuNU5rOHFLZkxScHlhRVdmSG5ReCticExKcU1nNzVQOHAzeXlMSDl0MHlYMkFyU2Nmdk55cFJvRFVGc013SXk2TXVJb3FDWmNHTmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwOTE5CWZpbGU6Tm9jdHVybmVfMC43LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAKdmJvTlNNN0pTSXVrR1hxcDEvdG1aZHNYeUprT0xEL3VjdlB2QjBxejB6OWNuK0xRbmVUTTBPbTlpRUZhTkJZS3N6NFdUcmFkV28yb2szOHYrVXhjQ2c9PQo="
                                          }
                   }
 }
