@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.8",
-    "notes":  "Fiabilisation complète du skip (Suivant / Précédent) : generation_id atomique anti-race condition, annulation immédiate yt-dlp/préchargement, coupure propre AutoMix, synchronisation shuffle/repeat et logs [SKIP]. Inclut aussi la recherche catalogue Spotify (0.7.7).",
+    "version":  "0.7.9",
+    "notes":  "Synchronisation Spotify complète et tolérante (pagination intégrale, retries 429, support /items 2026, playlists identifiées par spotify_id, progression temps réel et signalement des playlists éditoriales restreintes), stockage sécurisé refresh_token + fallback DPAPI Windows, et carte Discord Rich Presence améliorée.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.8_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWR5VW1ZOGxkV2tGUEd3R1dDMkE5UnpDblZnQVRQaXcvdEhIYkUzNWRZaHZsaEtHQm1nUWcyZ3oxdldvK256d0gzUnRCcStiSE5ZcGwxaUlmclhUdEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI5MTY0CWZpbGU6Tm9jdHVybmVfMC43LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44CmxEWmpjUEx3WXh4NjBOeHZZeVc4K3BCSTBWTlhibTRWZG5KWi93NnQwVFlWaWRyRTFsdm9VdGRNTEJENG8vbnpTL1luaC9sV1loRVc2VjQ1eVZVYUFBPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.9_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWFqenExWm03bDMrMHJXUWhXNkRaVlgxQVZtdzkyNWdjbjhQUXkzVXFNK0dlZlBTSlgvdytIY2p0Ky9zQzU0OHVWeGxlbXhHWDNhTXYxczNUQXdoNmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwMjA3CWZpbGU6Tm9jdHVybmVfMC43LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45ClAzT1EzOGFsTmhlYUdHV3NjOGRpVGNnZzRTeUphdThjeE5aTVJSZTlCTkJKWFRpSFg2ajMzT3UvTXhTYWJOYkxzdHZsVDVSWkNBMk9RdFBPVVRxK0N3PT0K"
                                          }
                   }
 }
