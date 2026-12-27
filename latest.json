@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.17",
-    "notes":  "Session Web Spotify résiliente (cache token single-flight, attente auto HTTP 429 avec décompte) et bouton Discord « Écouter sur Nocturne ».",
+    "version":  "0.7.18",
+    "notes":  "Connexion Spotify officielle en 1 clic (Gratuit et Premium) et suppression de la session WebView bloquée par Spotify.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.17_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVJDL3NOeUxEQUJTVjN2c2FGSlRVNlZSQ0ZCWTNBcjRiWVl1dHVlSDZjeEIrWnNyeGNmd2lOaUxHWGc1TzdwNjZZN2Y4SitsYmFGL1N1cDlUNHp0MEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDEwODQ1CWZpbGU6Tm9jdHVybmVfMC43LjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTcKbi94WSttdUJpeE42bVVFaDV5K1hkUWw3T1hWMGxpNXQzQ25obWMvTEpHN1FWRkx2a2lZeUVISnpONllsMy9tQTVDTnNuMzBnWmZzSWpRVi9YcC9WQXc9PQo="
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.18_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWVhQVliK3RIaFZXZ3c2M2JTMC9QSTFsd1R0MHB4a0pMTVAxZkV5eGozYTMvOWxsK3JBTnZlaXg5cndxbndEZ0I1MnlBRnlGNWQzeFlxbHZ6TXdUYkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDExNjU5CWZpbGU6Tm9jdHVybmVfMC43LjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTgKMkFpazFGcUkrbm5hUUh6Y08vQWNpbG1aV1kzLyt4OW56WWNIaFNxR29zOUxYV3JPQ3daY280dTY1TlhrSWoyQldFMnJEeXVyNmdZTHllM3p0ekJpQlE9PQo="
                                          }
                   }
 }
