@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.19",
-    "notes":  "Démarrage audio accéléré (expire=, bascule 1,5 s, 2e candidat, timeouts) et lignes épurées sans texte réseau.",
+    "version":  "0.7.20",
+    "notes":  "Connexion Spotify fiable (niveau Personnel / comptes Gratuits), ID client et Secret client chiffré, diagnostics copiables.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.19_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVFVbmFOKzcyYXdyamNjZ1NHMko5cUl0VmgzK0p6MzdDemFVVkNXS25BSFFidDErQW1VczNxSlphVDdrUXptQUFFWjZ1UnVBbnRGOVh2NksyOWFadUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDEyMzQwCWZpbGU6Tm9jdHVybmVfMC43LjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTkKSUFQZTE1K1NsT0hSWEs5a3ltVUlzRFQrZk1VL3VCaG9sYVVxZHMrL3ZmYWZ2TDErK1NvK084YTliMG9ZQUwxM1hBYnlaYUlMK3E5cExiME1ySXhXQXc9PQo="
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.20_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWJiQ2hGeHJEUkVtT3ZZN2w1TFFFOUNZcHVGU0FiYzBOOUdSbjVBWEczcStUcUNwc05jWGpucDVjRmtIUlNHREVkRXFqYXlCaTdPWnVDQjFTLzZlVlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU0MzcwCWZpbGU6Tm9jdHVybmVfMC43LjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjAKOFpsOFZyL1RXTFZWTTZXWVg1ZXZVRmJDWGFOLzcySmo0cFVZMEpNRWppczZjZTNnNk5tM1VHci80aTdyMzFEK2tYejJ1RE9WeXNQblJnY09rMEc5Qmc9PQo="
                                          }
                   }
 }
