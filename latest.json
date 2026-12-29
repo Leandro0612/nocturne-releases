@@ -1,10 +1,10 @@
 {
-    "version":  "0.7.22",
-    "notes":  "Fast-Path zéro-latence (tampon 48 Ko, HTTP/2 pré-chauffé, prefetch RAM 128 Ko au survol, clic pointerdown, télémétrie [LATENCY]) et AutoMix Dual-Deck equal-power pour tous (comptes gratuits, flux WebM/Opus avec duration_hint, multicanal Dolby Atmos, saut du silence d\u0027intro -50 dBFS et déclenchement anticipé -42 dBFS).",
+    "version":  "0.7.23",
+    "notes":  "Les musiques démarrent plus vite sans Premium. Correction d\u0027un bug de lecture avec certains noms d\u0027artistes accentués.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.22_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVYvNklZczREQmJENURJZTAxSXlKZXB6bUYzUjBseHhJUUV1b1Z6ZU5Td2xoN01kaC9LTytBblVCT3Y5eCthYUdBQ3dNSzRtOVpIWDZpN3o4VHQ2c1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk4Njk2CWZpbGU6Tm9jdHVybmVfMC43LjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjIKQ0ZlR2Vnbzl6bkxYOW96czJTYmpwYjlBb1NiMERkZEF3MUM4TzhDM3N6ZXdqVUZKd1dvcG1ZdHdUTlVEek5pT2NTOEMwbmxzU0wySm5xY0xkMENZQ2c9PQo="
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.7.23_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWNWQWNhSTBkODFvcFJReTFNRk9XYnFsS1NuVlhpMVBxMkp6ZmlzMVYyb0JRQjN5YnRpL2oxWmxiakM3VklOTC9UblNaR092T1F4SUU3aEdiS2YyNWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ0MzcxCWZpbGU6Tm9jdHVybmVfMC43LjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMKYkorVlQzOTFYUkkvMFNsQWZwbjJEVmxJaFlkbGFXNUgvdUtsZUpYcFpPRmNvbG5HQjdEcUp5K3lXS1BUSk1xb1B5MFZPSE42ZFVqWFVONnFZbkpiQmc9PQo="
                                          }
                   }
 }
