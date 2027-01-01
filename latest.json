@@ -1,10 +1,10 @@
 {
-    "version":  "0.9.8",
-    "notes":  "v0.9.8 : Pré-téléchargement intelligent \u0026 sauvegarde hors connexion sur Windows, résolveur VISIONOS anti-403 et moteur audio amélioré.",
+    "version":  "0.9.9",
+    "notes":  "Nocturne 0.9.9 : correctif de stabilité au démarrage et version finale macOS Universelle.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.9.8_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWZGZDd1K09Tbmppam0vemp5bmlFVjZPSmxqUkhyTk1KV1ZaamRXY1ZSclpkbVRoVDBPUlZ3QnowOXJxcGlMbVZCVVJvbFlwZnE3bC9XZHBsZnUvYmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE0ODAwCWZpbGU6Tm9jdHVybmVfMC45LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS44CitxS3ZQa3V5Z1JFaHNUd1ZXaXh1UkJCUHpLVGxaSHc0SmVUYkkxT3dvZVliM1dEQnhJUFJSRVl0MDQ5N3Rsb092ZUpHaEtZUm9kMGY2UVprREdQbkNRPT0K"
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.9.9_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eVowSUYxU1QrVUlVSy9RbUlJZkJ1R3hyejI1ditLNnJHb3ZUUVdUSi9qMGZXckhlcDdld1JuSFRaMC9iM3EyWVdXRkpPc0pQZkF6VWVyMXo5Ujkra2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MzAyCWZpbGU6Tm9jdHVybmVfMC45LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS45CnZQUnIxNFJPTjNFNzhrMEl3YkVpcThoS2hVZFJ6NDVYMlpTa2ErT01HUDNObUFGM3p5VzRtOTRtQjQvWHRpbWVqVnhWUTBOYkpiUVZZbCtsQUJGc0FRPT0K"
                                          }
                   }
 }
