@@ -1,14 +1,14 @@
 {
-  "version": "0.4.0",
-  "notes": "Écoute tes playlists en entier dans Nocturne avec ton compte Spotify Premium. Pour commencer : Réglages, puis Relier Spotify.",
-  "platforms": {
-    "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.4.0_mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMHJxeEpoLzZPQlQ5azV3UmhJd0hSdnlUeXNKRnQyN1F4eTZOVDdmUzVrM0JuZTYyS3JqWUJ1d3JMUFlpdkhWdDMyeW9LV0lmZk9aMXZ4eThPWlVYeHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3NjE0CWZpbGU6Tm9jdHVybmVfMC40LjBfbWFjLmFwcC50YXIuZ3oKWVh2R01GcDY3K09YY3RrTzZBYXo1aEpFVEo2Y25sYVpmOGRWK09tRnJMa1hLVEhCTzI0eENtdENwU1dzMzR2dG1pUG1jcHR2QXU4Mmk5aURoRkZvQVE9PQo="
-    },
-    "darwin-x86_64": {
-      "url": "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.4.0_mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWdhR0Q3ekJwMHJxeEpoLzZPQlQ5azV3UmhJd0hSdnlUeXNKRnQyN1F4eTZOVDdmUzVrM0JuZTYyS3JqWUJ1d3JMUFlpdkhWdDMyeW9LV0lmZk9aMXZ4eThPWlVYeHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3NjE0CWZpbGU6Tm9jdHVybmVfMC40LjBfbWFjLmFwcC50YXIuZ3oKWVh2R01GcDY3K09YY3RrTzZBYXo1aEpFVEo2Y25sYVpmOGRWK09tRnJMa1hLVEhCTzI0eENtdENwU1dzMzR2dG1pUG1jcHR2QXU4Mmk5aURoRkZvQVE9PQo="
-    }
-  }
+    "version":  "0.9.9",
+    "notes":  "Nocturne 0.9.9 pour macOS (Apple Silicon \u0026 Intel) : CoreAudio Float32, AutoMix temps réel, Égaliseur 6 bandes, Pré-téléchargement intelligent \u0026 Hors connexion.",
+    "platforms":  {
+                      "darwin-aarch64":  {
+                                             "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.9.9_mac.app.tar.gz",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWJQMHQwT05xNXhGaTNSbzlWVDhXS2pKZGt0d3hsUjlBVEJ2ck1qRTB3cjB2RFZGd3lDV3dZT3Zma00wdGtpT1VkRjRaZjEwaGxuV0w4N2VNUXBmUlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MzY5CWZpbGU6Tm9jdHVybmVfMC45LjlfbWFjLmFwcC50YXIuZ3oKQXNLS1Rhb2I0SE1YcmNNRlRNenJvaUlmMTVNZTFKS1RmTmsyc3pMQWxIN3hDMVdJTk41UnNsc1lSOVhjTGRkbStBWWc4SlplWE1yVHh3d3orNFhjQ1E9PQo="
+                                         },
+                      "darwin-x86_64":  {
+                                            "url":  "https://raw.githubusercontent.com/Leandro0612/nocturne-releases/main/versions/Nocturne_0.9.9_mac.app.tar.gz",
+                                            "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcERDb3VoZmk2eWJQMHQwT05xNXhGaTNSbzlWVDhXS2pKZGt0d3hsUjlBVEJ2ck1qRTB3cjB2RFZGd3lDV3dZT3Zma00wdGtpT1VkRjRaZjEwaGxuV0w4N2VNUXBmUlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MzY5CWZpbGU6Tm9jdHVybmVfMC45LjlfbWFjLmFwcC50YXIuZ3oKQXNLS1Rhb2I0SE1YcmNNRlRNenJvaUlmMTVNZTFKS1RmTmsyc3pMQWxIN3hDMVdJTk41UnNsc1lSOVhjTGRkbStBWWc4SlplWE1yVHh3d3orNFhjQ1E9PQo="
+                                        }
+                  }
 }
